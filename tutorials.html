@@ -23,192 +23,13 @@
 			</header>
 
 			<section>
-				<header>				
-					<h1>Tutorials</h1>
-				</header>
-
-				<p> For any questions regarding the tutorials, please contact the 
-					Tutorial chair Dr Emir Demirović (<a href="mailto:e.demirovic@tudelft.nl">e.demirovic@tudelft.nl</a>).</p>
-				
-				<h2>Explainable Constraint Solving - A Hands-On Tutorial</h2>
-<!-- 
-				<span class="bold">Organisers</span>: Ignace Bleukx, Dimos Tsouros, Prof. Tias Guns.
-				<br><br> -->
-
-				<!-- <h3>Abstract</h3> -->
-				<p> Explainable constraint solving is a sub-field of explainable 
-					AI (XAI) concerned with explaining constraint (optimization) 
-					problems. Although constraint models are explicit: they are 
-					written down in terms of individual constraints that need to 
-					be satisfied, the solution to such models can be non-trivial 
-					to understand.
-				</p>
-
-				<p>Driven by the use-case of nurse scheduling, we will 
-					demonstrate the type of questions a user can have about 
-					(non)-solutions, as well as reviewing what kind of 
-					computational tools are available today to answer such 
-					questions. We will cover classical methods such as MUS/MCS 
-					extraction, and more recent advances in the field such as 
-					step-wise explanations, constraint relaxation methods and 
-					counterfactual solutions.
-					We will demonstrate and give special attention to techniques 
-					that we have successfully (re)implemented on top of the 
-					CPMpy constraint solving library, and hence can be readily 
-					used today.
-				</p>
-
-				<p>Check out Tias' code for this tutorial <a href="https://github.com/CPMpy/CP23-tutorial/" target="_blank">here</a>!
-<!-- 
-				<span class="bold">Ignace Bleukx</span> is a 2nd-year PhD 
-				student at KU Leuven and a key developer of the CPMpy library, 
-				which he presented in a tutorial at IJCAI'22. His PhD centers 
-				around explainable constraint solving with a special interest 
-				in explaining optimization problems.
-				<br>
-				<span class="bold">Dimos Tsouros</span> is a PostDoc at the DTAI 
-				KU Leuven lab. His expertise is in interactive constraint 
-				acquisition, earning an honorable mention in the Doctoral 
-				Dissertation Award of ACP in 2022. He has a strong interest in 
-				rich interactive techniques between users and solvers, focusing 
-				on a more human-aware approach to the solving process.
-				<br>
-				<span class="bold">Prof. Tias Guns</span> works at the 
-				intersection of constraint solving, machine learning and 
-				explainable AI. With his prestigious ERC Consolidator grant on 
-				'Conversational Human-aware Technologies for Optimisation' he is 
-				pushing the boundaries of what can be done at the intersection 
-				of these fields.
-				<br>
-				<br>
-				<br> -->
-
-			  	<div class="all-speakers">
-					<div class = "speaker">
-						<div class = "speaker-photo">
-							<img src="images/speakers/ignace_cropped.jpg" 
-							alt="Ignace Bleukx" 
-							class="responsive" />
-						</div>
-						<div class = "speaker-title">
-							<p class="bold">Ignace Bleukx <a class="icon solid fa-envelope" href="mailto:ignace.bleukx@kuleuven.be"></a></p>
-					  	</div>
-						<div class = "speaker-bio">
-							<p>Ignace Bleukx is a 2nd-year PhD 
-								student at KU Leuven and a key developer of the CPMpy library, 
-								which he presented in a tutorial at IJCAI'22. His PhD centers 
-								around explainable constraint solving with a special interest 
-								in explaining optimization problems.</p>
-						</div>
-							<p style="margin-bottom:1.5cm;"></p>
-					</div>
-
-					<div class = "speaker">
-						<div class = "speaker-photo">
-							<img src="images/speakers/tsouros_cropped.png" 
-							alt="Dimos Tsouros" 
-							class="responsive" />
-						</div>
-						<div class = "speaker-title">
-							<p class="bold">Dimos Tsouros <a class="icon solid fa-envelope" href="mailto:dimos.tsouros@kuleuven.be"></a></p>
-					  	</div>
-						<div class = "speaker-bio">
-							<p>Dimos Tsouros is a PostDoc at the DTAI 
-								KU Leuven lab. His expertise is in interactive constraint 
-								acquisition, earning an honorable mention in the Doctoral 
-								Dissertation Award of ACP in 2022. He has a strong interest in 
-								rich interactive techniques between users and solvers, focusing 
-								on a more human-aware approach to the solving process.</p>
-						</div>
-							<p style="margin-bottom:1.5cm;"></p>
-					</div>
-					<div class = "speaker">
-						<div class = "speaker-photo">
-							<img src="images/speakers/tias.jpg" 
-							alt="Prof. Tias Guns" 
-							class="responsive" />
-						</div>
-						<div class = "speaker-title">
-							<p class="bold">Prof. Tias Guns <a class="icon solid fa-envelope" href="mailto:tias.guns@kuleuven.be"></a></p>
-					  	</div>
-						<div class = "speaker-bio">
-							<p>Prof. Tias Guns works at the 
-								intersection of constraint solving, machine learning and 
-								explainable AI. With his prestigious ERC Consolidator grant on 
-								'Conversational Human-aware Technologies for Optimisation' he is 
-								pushing the boundaries of what can be done at the intersection 
-								of these fields.</p>
-						</div>
-							<p style="margin-bottom:1.5cm;"></p>
-					</div>
-				</div>
-				<br>
-				<br>
-  
-
-				<h2>Machine Learning for Solvers</h2>
-
-				<p>From its very beginning as a field, AI has had two primary pillars, namely, learning and reasoning. 
-					For a variety of reasons, until recently there has been little interaction between these two 
-					sub-fields of AI. Fortunately, in the last decade or so, many researchers have been attempting to 
-					bridge learning and reasoning, with the goal of solving problems that are otherwise too difficult or 
-					impossible to solve. In this tutorial, I will present a particular approach to leveraging learning 
-					in service of reasoning in the context of SAT/SMT solvers. I will provide historical context of the 
-					different ways in which learning has been used for reasoning, and then zero-in on the use of 
-					reinforcement learning in solvers. Time permitting, I will also touch upon research in the opposite 
-					direction, i.e., the use of solvers in service of learning.
-				</p>
-
-				<!-- <span class="bold">Dr. Vijay Ganesh</span> is an associate 
-				professor at the University of Waterloo and the Co-Director of 
-				the Waterloo Artificial Intelligence Institute. Prior to joining 
-				Waterloo in 2012, he was a research scientist at MIT (2007-2012) 
-				and completed his PhD in computer science from Stanford in 2007. 
-				Vijay's primary area of research is the theory and practice of 
-				SAT/SMT solvers aimed at AI, software engineering, security, 
-				mathematics, and physics. In this context he has led the 
-				development of many SAT/SMT solvers, most notably, STP, Z3 
-				string, MapleSAT, and MathCheck. He has also proved several 
-				decidability and complexity results in the context of 
-				first-order theories. He has won over 30 awards, honors, and 
-				medals to-date for his research, including an ACM Impact Paper 
-				Award at ISSTA 2019, ACM Test of Time Award at CCS 2016, and a 
-				Ten-Year Most Influential Paper citation at DATE 2008. He is the 
-				Editor-in-Chief of the Springer book series "Progress in 
-				Computer Science and Applied Logic" (PCSAL) and has co-chaired 
-				many conferences, workshops, and seminars including a Simons 
-				Institute semester @ Berkeley on Boolean Satisfiability in 2021. -->
-
-
-
-				<div class="all-speakers">
-					<div class = "speaker">
-						<div class = "speaker-photo">
-							<img src="images/speakers/vijay.jpg" 
-							alt="Dr. Vijay Ganesh" 
-							class="responsive" />
-						</div>
-						<div class = "speaker-title">
-							<p class="bold">Dr. Vijay Ganesh <a class="icon solid fa-envelope" href="mailto:vijay.ganesh@uwaterloo.ca"></a></p>
-					  	</div>
-						<div class = "speaker-bio">
-							<p>Dr. Vijay Ganesh is an associate professor at the University of Waterloo and the 
-								Co-Director of the Waterloo Artificial Intelligence Institute. Prior to joining Waterloo 
-								in 2012, he was a research scientist at MIT (2007-2012) and completed his PhD in 
-								computer science from Stanford in 2007. Vijay's primary area of research is the theory 
-								and practice of SAT/SMT solvers aimed at AI, software engineering, security, 
-								mathematics, and physics. In this context he has led the development of many SAT/SMT 
-								solvers, most notably, STP, Z3 string, MapleSAT, and MathCheck. He has also proved 
-								several decidability and complexity results in the context of first-order theories. He 
-								has won over 30 awards, honors, and medals to-date for his research, including an ACM 
-								Impact Paper Award at ISSTA 2019, ACM Test of Time Award at CCS 2016, and a Ten-Year 
-								Most Influential Paper citation at DATE 2008.</p>
-						</div>
-							<!-- <p style="margin-bottom:1.5cm;"></p> -->
-					</div>
-				</div>
-				
-			</section>
+<header><h1>Tutorials</h1></header>
+<p>TBD</p>
+<h2>Explainable Constraint Solving - A Hands-On Tutorial</h2>
+<p>TBD</p>
+<h2>Machine Learning for Solvers</h2>
+<p>TBD</p>
+</section>
 		
 
 			</div>
@@ -241,14 +62,14 @@
 					<span class="opener">PROGRAM</span>
 					<ul>
 						<li><a href="schedule.html">Program Overview</a></li>
-						<li><a href="https://www.easychair.org/smart-program/CP2023/" target="_blank">Detailed Program</a></li>
-						<li><a href="https://www.dagstuhl.de/dagpub/978-3-95977-300-3" target="_blank">Proceedings</a></li>
+						<li><a href="detailed-program.html">Detailed Program</a></li>
+						<li><a href="proceedings.html">Proceedings</a></li>
 						<br>
 						<li><a href="accepted_papers.html">Accepted Papers</a></li>
 						<li><a href="invited-talks.html">Invited Talks</a></li>
 						<li><a href="workshops.html">Workshops</a></li>
 						<li><a href="tutorials.html">Tutorials</a></li>
-						<li><a href="https://sites.google.com/view/dpcp23/home" target="_blank">Doctoral Program</a></li>
+						<li><a href="doctoral-program.html">Doctoral Program</a></li>
 						<li><a href="dei.html">DEI Initiatives</a></li>
 					</ul>
 				</li>
@@ -265,10 +86,10 @@
 					<span class="opener">SPONSOR INFORMATION</span>
 					<ul>
 						<li><a href="sponsors.html">This year's sponsors</a></li>
-						<li><a href="documents/CP2023_sponsorship-update.pdf" runat="server">Sponsorship for Constraint Programming (CP) 2027</a></li>
+						<li><a href="sponsorship.html">Sponsorship for Constraint Programming (CP) 2027</a></li>
 					</ul>
 				</li>
-				<li><a href="https://photos.google.com/share/AF1QipMVET7pFbG182M0HKE1AZg3qe1diWIyqw_SR7WFXbbellk3EXG-ebTxtOW62cAtLw?key=Ul8wYUdhU0hmV1lkRkg0Nk1oN2xsV3pOM3JsTW1n" target="_blank">Pictures</a></li>
+				<li><a href="pictures.html">Pictures</a></li>
 				</ul>
 			</nav>
 
@@ -279,22 +100,22 @@
 	    		<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>April 27th</s> April 28th</td>
+				<td>TBD</td>
 			</tr>
 			
 			<tr>
 				<th>Full Paper Submission</th>
-				<td><s>May 2nd</s> May 5th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td><s>June 10th</s> June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td><s>June 14th</s> June 19th</td>
+				<td>TBD</td>
 			</tr>
 
 			</table>
@@ -304,22 +125,22 @@
 			<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>May 1st</s> May 2nd</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Full Paper Submission</th>
-				<td>May 17th (unchanged)</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td>June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td>June 17th</td>
+				<td>TBD</td>
 			</tr>
 			</table>
 
@@ -328,12 +149,12 @@
 			<col width="60%"><col width="40%">
                 <tr>
                     <th>Final Notification</th>
-                    <td><s>July 3rd</s> July 6th</td>
+                    <td>TBD</td>
                 </tr>
 
                 <tr>
                     <th>Camera Ready</th>
-                    <td><s>July 10th</s> July 15th</td>
+                    <td>TBD</td>
                 </tr>
                 </table>
     		      <p style="font-size: .85em"> Dates are intended as <a href="https://www.timeanddate.com/time/zones/aoe">anywhere on Earth</a> (AoE). </p>                    

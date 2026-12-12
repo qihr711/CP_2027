@@ -12,8 +12,8 @@
 			.photo-grid { columns: 3 210px; column-gap: 12px; margin: 0.8em 0 1.8em 0; }
 			.photo-grid figure { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 12px 0; }
 			.photo-grid a { display: block; border-bottom: none; }
-			.photo-grid img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); transition: transform .25s ease, box-shadow .25s ease; }
-			.photo-grid a:hover img { transform: scale(1.03); box-shadow: 0 6px 16px rgba(0,0,0,.28); }
+			.photo-grid img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: block; transition: box-shadow .25s ease; }
+			.photo-grid a:hover img { box-shadow: 0 6px 16px rgba(0,0,0,.28); }
 			.photo-grid figcaption { font-size: .78em; color: #8a8a8a; margin-top: 4px; }
 		</style>
 
@@ -39,7 +39,34 @@
 					<b>We recommend booking early, as hotels tend to fill up quickly.</b>
 				</p>
 
-				<h2><a href="https://www.ihg.com/intercontinental/hotels/gb/en/changchun/cgqtz/hoteldetail">InterContinental Changchun High Tech Zone</a> (5-star)<br>CNY 600 (approx. EUR 83) per night</h2>
+				<h2>Hotels and Jilin University</h2>
+                <p>Explore the locations of the conference venue, nearby hotels, and Jilin University Qianwei South Campus. Select a marker for details.</p>
+                <div id="accommodation-map" style="height: 430px; width: 100%; border-radius: 8px; margin-bottom: 1em;" role="region" aria-label="Map of hotels and Jilin University Qianwei South Campus"></div>
+                <p>Map locations are approximate. Campus buildings and entrances are spread across a large area; check your destination and route before travelling. <a href="https://www.openstreetmap.org/#map=15/43.8195/125.2790" target="_blank" rel="noopener">Open the area in OpenStreetMap</a>.</p>
+                <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+                <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+                <script>
+                (function () {
+                    if (typeof L === 'undefined') { document.getElementById('accommodation-map').textContent = 'Map could not be loaded. Please use the OpenStreetMap link below.'; return; }
+                    var map = L.map('accommodation-map', { scrollWheelZoom: false });
+                    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+                    var places = [
+                        { point: [43.8190757, 125.2868535], title: 'InterContinental Changchun High Tech Zone', detail: 'Conference venue · 333 Huoju Road' },
+                        { point: [43.8188182, 125.2877506], title: 'Holiday Inn Changchun High Tech Zone', detail: '633 Zhenyu Road' },
+                        { point: [43.8200244, 125.2846191], title: 'Orange Hotel (Jilin University South Campus)', detail: 'Near Qianjin Street and Xinghuo Road' },
+                        { point: [43.82023, 125.27058], title: 'Jilin University Qianwei South Campus', detail: 'Approximate campus location' }
+                    ];
+                    var bounds = [];
+                    places.forEach(function (place) {
+                        var marker = L.marker(place.point).addTo(map).bindPopup('<strong>' + place.title + '</strong><br>' + place.detail);
+                        marker.bindTooltip(place.title, { direction: 'top' });
+                        bounds.push(place.point);
+                    });
+                    map.fitBounds(bounds, { padding: [35, 35], maxZoom: 15 });
+                }());
+                </script>
+
+                <h2><a href="https://www.ihg.com/intercontinental/hotels/gb/en/changchun/cgqtz/hoteldetail">InterContinental Changchun High Tech Zone</a> (5-star)<br>CNY 600 (approx. EUR 83) per night</h2>
 
 				<p>Special group rate for CP: <b>TBD</b></p>
 
@@ -267,10 +294,27 @@
 
 </div>
 
-				<h2>Other options</h2>
+<h2><a href="https://www.trip.com/hotels/changchun-hotel-detail-127700956/orange-hotel/">Orange Hotel (Changchun Jilin University South Campus Qianjin Street)</a> (3-star)<br>CNY 350 (approx. EUR 48) per night</h2>
+                <p>Special group rate for CP: <b>TBD</b></p>
+                <p>Located approximately 80 metres east of the intersection of Qianjin Street and Xinghuo Road, Changchun. The hotel is near Jilin University's South Campus.</p>
+                
+                <div class="photo-grid">
+<figure><a href="images/accommodation/orange/01.jpg" target="_blank"><img src="images/accommodation/orange/01.jpg" loading="lazy" alt="Orange Hotel — Exterior &amp; surroundings" /></a><figcaption>Exterior &amp; surroundings</figcaption></figure>
+<figure><a href="images/accommodation/orange/02.jpg" target="_blank"><img src="images/accommodation/orange/02.jpg" loading="lazy" alt="Orange Hotel — Exterior &amp; surroundings" /></a><figcaption>Exterior &amp; surroundings</figcaption></figure>
+<figure><a href="images/accommodation/orange/09.jpg" target="_blank"><img src="images/accommodation/orange/09.jpg" loading="lazy" alt="Orange Hotel — Lobby &amp; public areas" /></a><figcaption>Lobby &amp; public areas</figcaption></figure>
+<figure><a href="images/accommodation/orange/12.jpg" target="_blank"><img src="images/accommodation/orange/12.jpg" loading="lazy" alt="Orange Hotel — Lobby &amp; public areas" /></a><figcaption>Lobby &amp; public areas</figcaption></figure>
+<figure><a href="images/accommodation/orange/06.jpg" target="_blank"><img src="images/accommodation/orange/06.jpg" loading="lazy" alt="Orange Hotel — Restaurants &amp; dining" /></a><figcaption>Restaurants &amp; dining</figcaption></figure>
+<figure><a href="images/accommodation/orange/03.jpg" target="_blank"><img src="images/accommodation/orange/03.jpg" loading="lazy" alt="Orange Hotel — Guest rooms" /></a><figcaption>Guest rooms</figcaption></figure>
+<figure><a href="images/accommodation/orange/04.jpg" target="_blank"><img src="images/accommodation/orange/04.jpg" loading="lazy" alt="Orange Hotel — Guest rooms" /></a><figcaption>Guest rooms</figcaption></figure>
+<figure><a href="images/accommodation/orange/07.jpg" target="_blank"><img src="images/accommodation/orange/07.jpg" loading="lazy" alt="Orange Hotel — Leisure &amp; recreation" /></a><figcaption>Leisure &amp; recreation</figcaption></figure>
+<figure><a href="images/accommodation/orange/08.jpg" target="_blank"><img src="images/accommodation/orange/08.jpg" loading="lazy" alt="Orange Hotel — Business facilities" /></a><figcaption>Business facilities</figcaption></figure>
+</div>
 
-				<p>To be confirmed.</p>
-</section>
+
+<h2>Other options</h2>
+<p>To be confirmed.</p>
+
+            </section>
 
 			</div>
 		</div>
@@ -302,14 +346,14 @@
 					<span class="opener">PROGRAM</span>
 					<ul>
 						<li><a href="schedule.html">Program Overview</a></li>
-						<li><a href="https://www.easychair.org/smart-program/CP2023/" target="_blank">Detailed Program</a></li>
-						<li><a href="https://www.dagstuhl.de/dagpub/978-3-95977-300-3" target="_blank">Proceedings</a></li>
+						<li><a href="detailed-program.html">Detailed Program</a></li>
+						<li><a href="proceedings.html">Proceedings</a></li>
 						<br>
 						<li><a href="accepted_papers.html">Accepted Papers</a></li>
 						<li><a href="invited-talks.html">Invited Talks</a></li>
 						<li><a href="workshops.html">Workshops</a></li>
 						<li><a href="tutorials.html">Tutorials</a></li>
-						<li><a href="https://sites.google.com/view/dpcp23/home" target="_blank">Doctoral Program</a></li>
+						<li><a href="doctoral-program.html">Doctoral Program</a></li>
 						<li><a href="dei.html">DEI Initiatives</a></li>
 					</ul>
 				</li>
@@ -326,10 +370,10 @@
 					<span class="opener">SPONSOR INFORMATION</span>
 					<ul>
 						<li><a href="sponsors.html">This year's sponsors</a></li>
-						<li><a href="documents/CP2023_sponsorship-update.pdf" runat="server">Sponsorship for Constraint Programming (CP) 2027</a></li>
+						<li><a href="sponsorship.html">Sponsorship for Constraint Programming (CP) 2027</a></li>
 					</ul>
 				</li>
-				<li><a href="https://photos.google.com/share/AF1QipMVET7pFbG182M0HKE1AZg3qe1diWIyqw_SR7WFXbbellk3EXG-ebTxtOW62cAtLw?key=Ul8wYUdhU0hmV1lkRkg0Nk1oN2xsV3pOM3JsTW1n" target="_blank">Pictures</a></li>
+				<li><a href="pictures.html">Pictures</a></li>
 				</ul>
 			</nav>
 
@@ -340,22 +384,22 @@
 	    		<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>April 27th</s> April 28th</td>
+				<td>TBD</td>
 			</tr>
 			
 			<tr>
 				<th>Full Paper Submission</th>
-				<td><s>May 2nd</s> May 5th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td><s>June 10th</s> June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td><s>June 14th</s> June 19th</td>
+				<td>TBD</td>
 			</tr>
 
 			</table>
@@ -365,22 +409,22 @@
 			<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>May 1st</s> May 2nd</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Full Paper Submission</th>
-				<td>May 17th (unchanged)</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td>June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td>June 17th</td>
+				<td>TBD</td>
 			</tr>
 			</table>
 
@@ -389,12 +433,12 @@
 			<col width="60%"><col width="40%">
                 <tr>
                     <th>Final Notification</th>
-                    <td><s>July 3rd</s> July 6th</td>
+                    <td>TBD</td>
                 </tr>
 
                 <tr>
                     <th>Camera Ready</th>
-                    <td><s>July 10th</s> July 15th</td>
+                    <td>TBD</td>
                 </tr>
                 </table>
     		      <p style="font-size: .85em"> Dates are intended as <a href="https://www.timeanddate.com/time/zones/aoe">anywhere on Earth</a> (AoE). </p>                    

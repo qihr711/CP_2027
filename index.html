@@ -75,233 +75,28 @@
 				</div>
 
 
-				<center>
-					<span class="image main"><img src="images/cp-banner.png" alt="" /></span>
-				</center>
+				<div class="campus-collage" aria-label="Views of Jilin University">
+  <img class="campus-main" src="images/home/campus-1.jpg" alt="Jilin University campus and university stone" />
+  <img class="campus-wide" src="images/home/campus-2.jpg" alt="Jilin University campus and greenery" />
+  <img class="campus-top" src="images/home/campus-3.jpg" alt="Campus monument framed by spring blossoms" />
+  <img class="campus-lake" src="images/home/campus-4.png" alt="Aerial view of a campus lake in autumn" />
+  <img class="campus-building" src="images/home/campus-5.png" alt="University building under a clear sky" />
+  <img class="campus-evening" src="images/home/campus-6.png" alt="Campus building at dusk" />
+</div>
+<style>
+.campus-collage{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(3,1fr);gap:6px;aspect-ratio:2.05;margin:1.5em 0 2em;overflow:hidden}
+.campus-collage img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
+.campus-main{grid-column:1;grid-row:1 / 4}.campus-wide{grid-column:2;grid-row:1 / 3}.campus-top{grid-column:3;grid-row:1}.campus-lake{grid-column:3;grid-row:2}.campus-building{grid-column:2;grid-row:3}.campus-evening{grid-column:3;grid-row:3}
+@media(max-width:736px){.campus-collage{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,120px);aspect-ratio:auto;gap:4px}.campus-main{grid-column:1;grid-row:1 / 3}.campus-wide{grid-column:2;grid-row:1}.campus-top{grid-column:2;grid-row:2}.campus-lake{grid-column:1;grid-row:3}.campus-building{grid-column:2;grid-row:3}.campus-evening{display:none!important}}
+</style>
 
-				<div id="Updates">
-				<h2>Updates</h2>
+				<div id="Updates"><h2>Updates</h2><p>TBD</p></div>
 
-				<p><i>For regular updates and the latest news, follow us on Twitter 
-					<a href="https://twitter.com/cp_conf" target="_blank">@cp_conf</a> and 
-					<a href="https://twitter.com/cp2023conf" target="_blank">@cp2023conf</a>,
-					or on <a rel="me" href="https://mastodon.acm.org/@cp2023conf">Mastodon</a> at <a rel="me" href="https://mastodon.acm.org/@cp2023conf" target="_blank">@cp2023conf@mastodon.acm.org</a>.
-				</p>
-				<p>
-				<b>Sep 27th</b>: Check out the <a href="https://www.dagstuhl.de/dagpub/978-3-95977-300-3" target="_blank">finalised proceedings</a>!
-				<br>
-				<b>Sep 26th</b>: You can find the code for the <i>Explainable Constraint Solving</i> tutorial <a href="https://github.com/CPMpy/CP23-tutorial/" target="_blank">here</a>!
-				<br>
-				<b>Sep 11th</b>: Thanks everyone for attending CP and for all your contributions! You can find the pictures we took at the event <a href="https://photos.google.com/share/AF1QipMVET7pFbG182M0HKE1AZg3qe1diWIyqw_SR7WFXbbellk3EXG-ebTxtOW62cAtLw?key=Ul8wYUdhU0hmV1lkRkg0Nk1oN2xsV3pOM3JsTW1n" target="_blank">here</a>. See you next year!
-				<br>
-				<b>Aug 25th</b>: We have finalised the <a href="https://www.easychair.org/smart-program/CP2023/">main conference schedule</a>!! (possibly modulo  minor changes)
-				<br>
-				<b>Aug 25th</b>: The DPSolve workshop has now also released its <a href="https://sites.google.com/view/dpsolve2023/program">program</a>!
-				<br>
-				<b>Aug 24th</b>: Check out the <a href="dei.html">program</a> for the DEI Special Event!
-				<br>
-				<b>Aug 18th</b>: The <a href="https://sites.google.com/uconn.edu/cp2023-opt4sports2023/program" target="_blank">Optimization for Sports</a> 
-				and the <a href="https://freuder.wordpress.com/progress-towards-the-holy-grail-workshops/pthg-23-the-sixth-workshop-on-progress-towards-the-holy-grail/" target="_blank">Progress Towards the Holy Grail</a>
-				workshops have also published their programs!
-				<br>
-				<b>Aug 17th</b>: We have uploaded more information on the <a href="invited-talks.html">Invited Talks</a> and on the <a href="tutorials.html">Tutorials</a>. Check it out!
-				<br>
-				<b>Aug 16th</b>: Check out the <a href="https://modref.github.io/ModRef2023.html" target="_blank">program</a> for the Workshop on Constraint Modelling and Reformulation!
-				<br>
-				<b>Aug 15th</b>: The <a href="https://hsimonis.github.io/WTCP2023/" target="_blank">program</a> for the Workshop on Teaching Constraint Programming is now available!
-				<br>
-				<b>Aug 15th</b>: Don't forget to indicate your meal choice in the email you have received after registration. Deadline is today AoE!
-				<br>
-				<b>Aug 13th</b>: Check out the <i>preliminary</i> <a href="https://www.easychair.org/smart-program/CP2023/" target="_blank">detailed schedule</a>!
-				<br>
-				<b>Aug 13th</b>: Click <a href="https://sites.google.com/view/dpcp23/home" target="_blank">here</a> to find everything you need to know about the Doctoral Program.
-				<br>
-				<b>Aug 7th</b>: We have uploaded a <a href="schedule.html">preliminary schedule</a> for CP 2027!
-				<br>
-				<b>July 11th</b>: Our <a href="registration.html">Registration page</a> is live!
-				<br>
-				<b>July 11th</b>: Check out our updated <a href="hotels.html">Accommodation page</a> 
-					to find a hotel.
-				<br>
-				<b>July 10th</b>: Please check out our 
-					<a href="cfdei.html">Call for DEI Scholarship</a> (application deadline: 31 July, 2027).
-				<br>
-				<s><b>July 4th:</b> The abstract and paper submission deadlines 
-					for the doctoral program have been extended! Check the 
-					<a href="dp_cfp.html">Doctoral Program CfP</a> for more 
-					details. </s>
-				<br>
-				<b>June 28th:</b> Check the <a href="tutorials.html">Tutorials page</a> for the 
-					abstracts of this year's tutorials.
-				<br>
-				<b>June 21st:</b> Check the <a href="workshops.html">Workshop page</a> for the submission deadlines 
-				of this year's workshops.
-				<br>
-				<s><b>April 26th:</b> Some submission deadlines have been extended, see the <a href="cfp.html">Call for Papers</a>.</s></p>
+
+
+				<div id="Sponsors"><h2>Sponsors</h2><p>TBD</p><h3>Gold sponsors</h3><p>TBD</p><h3>Other sponsors</h3><p>TBD</p></div>
 				</div>
 
-
-
-				<div id="Sponsors">
-					<h2>Sponsors</h2>
-					<p>
-						CP 2027 appreciates the generous support of our sponsors.
-					</p>
-					<br>
-
-					
-					<!-- <div id="gold sponsors">
-						<h3>Gold sponsors</h3>
-						<div class="row">
-							<a href="http://a4cp.org/" target="_blank">
-								<img src="./images/sponsors/sponsor_acp.jpg" 
-								width="250" 
-								alt="Association for Constraint Programming (ACP)"
-								style="padding-bottom:1.0em;" 
-								class="responsive"></a>
-							<a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank">
-								<img src="./images/sponsors/aij.jpg" 
-								width="250" 
-								alt="Artificial Intelligence Journal (AIJ)"
-								style="padding-bottom:1.0em;" 
-								class="responsive"></a>
-							<a href="https://www.scheduleopt.com" target="_blank">
-								<img src="./images/sponsors/sponsor_scheduleOpt_logo_margin.svg" 
-								width="250" 
-								alt="ScheduleOpt"
-								style="padding-bottom:1.0em;" 
-								class="responsive"></a>
-							<a href="https://www.utsc.utoronto.ca/mgmt/" target="_blank">
-								<img src="./images/sponsors/sponsor_UTSC_m-lImvuw_400x400.jpg" 
-								width="250" 
-								alt="Dept. of Management, UTSC"
-								style="padding-bottom:1.0em;" 
-								class="responsive"></a>
-						</div>
-					</div>
-					<br>
-					<br> -->
-
-					<!-- <div id="gold sponsors">
-						<h3>Gold sponsors</h3>
-						<div class="row">
-							<div class="column">
-								<a href="http://a4cp.org/" target="_blank">
-									<img src="./images/sponsors/sponsor_acp.jpg" width="105" alt="Association for Constraint Programming (ACP)"></a>
-								<a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank">
-									<img src="./images/sponsors/aij.jpg" width="105" alt="Artificial Intelligence Journal (AIJ)"></a>
-							</div>
-							<div class="column">
-								<a href="https://www.scheduleopt.com" target="_blank">
-									<img src="./images/sponsors/sponsor_scheduleOpt_logo_margin.svg" width="250" alt="ScheduleOpt"></a>
-							</div>
-							<div class="column">
-								<a href="https://www.utsc.utoronto.ca/mgmt/" target="_blank">
-									<img src="./images/sponsors/sponsor_UTSC_m-lImvuw_400x400.jpg" width="250" alt="Dept. of Management, UTSC"></a>
-							</div>
-
-						</div>
-					</div>
-					<br>
-					<br> -->
-
-					
-					<div id="gold sponsors">
-						<h3>Gold sponsors</h3>
-						<div class="row">
-								<a href="http://a4cp.org/" target="_blank">
-									<img src="./images/sponsors/sponsor_acp.jpg" height="100" alt="Association for Constraint Programming (ACP)"></a>
-								<a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank">
-									<img src="./images/sponsors/aij.jpg" height="140" alt="Artificial Intelligence Journal (AIJ)"></a>
-								<a href="https://www.scheduleopt.com" target="_blank">
-									<img src="./images/sponsors/sponsor_scheduleOpt_logo_margin.svg" height="140" alt="ScheduleOpt"></a>
-								<a href="https://www.utsc.utoronto.ca/mgmt/" target="_blank">
-									<img src="./images/sponsors/sponsor_UTSC_m-lImvuw_400x400.jpg" height="140" alt="Dept. of Management, UTSC"></a>
-						</div>
-					</div>
-					<br>
-					<br>
-					
-					<!-- <div id="other sponsors">
-						<h3>Other sponsors</h3>
-						<div class="row">
-							<a href="https://www.cosling.com" target="_blank">
-								<img src="./images/sponsors/sponsor_cosling_thumbnail.png" width="200" alt="Cosling Constraint Solving"></a>
-							<a href="https://www.google.com" target="_blank">
-								<img src="./images/sponsors/sponsor_googlelogo_color_416x140dp.png" width="200" alt="Google"></a>
-							<a href="https://www.ibm.com" target="_blank">
-								<img src="./images/sponsors/sponsor_ibm_02_8-bar-reverse.svg" width="200" alt="IBM"></a>
-							<a href="https://www.merl.com/" target="_blank">
-								<img src="./images/sponsors/sponsor_MERL-Logo-tall.jpg" width="200" alt="Mitsubishi Electric Research Laboratories (MERL)"></a>
-							<a href="https://www.minlp.com" target="_blank">
-								<img src="./images/sponsors/sponsor_TheOPFirmBlue.png" width="200" alt="The Optimization Firm. Makers of the BARON solver."></a>
-						</div>
-					</div> -->
-
-					<!-- <div id="other sponsors">
-						<h3>Other sponsors</h3>
-						<div class="row">
-							<div class="column">
-								<a href="https://www.cosling.com" target="_blank">
-									<img src="./images/sponsors/sponsor_cosling_thumbnail.png" width="200" alt="Cosling Constraint Solving"></a>
-							</div>
-							<div class="column">
-								<a href="https://www.ibm.com" target="_blank">
-									<img src="./images/sponsors/sponsor_ibm_02_8-bar-reverse.svg" width="200" alt="IBM"></a>
-							</div>
-							<div class="column">
-								<a href="https://www.google.com" target="_blank">
-									<img src="./images/sponsors/sponsor_googlelogo_color_416x140dp.png" width="200" alt="Google"></a>
-								<a href="https://www.merl.com/" target="_blank">
-									<img src="./images/sponsors/sponsor_MERL-Logo-tall.jpg" width="200" alt="Mitsubishi Electric Research Laboratories (MERL)"></a>
-								<a href="https://www.minlp.com" target="_blank">
-									<img src="./images/sponsors/sponsor_TheOPFirmBlue.png" width="200" alt="The Optimization Firm. Makers of the BARON solver."></a>
-							</div>
-						</div>
-					</div> -->
-
-					<div id="other sponsors">
-						<h3>Sponsors</h3>
-						<div class="row">
-							<a href="https://www.cosling.com" target="_blank">
-								<img src="./images/sponsors/sponsor_cosling_thumbnail.png" height="90" alt="Cosling Constraint Solving"></a>
-							<a href="https://www.ibm.com" target="_blank">
-								<img src="./images/sponsors/sponsor_IBM_logo_pos_RGB.png" height="90" alt="IBM"></a>
-							<a href="https://www.google.com" target="_blank">
-								<img src="./images/sponsors/sponsor_googlelogo_color_416x140dp.png" height="90" alt="Google"></a>
-							<a href="https://www.merl.com/" target="_blank">
-								<img src="./images/sponsors/sponsor_MERL-Logo-tall.jpg" height="90" alt="Mitsubishi Electric Research Laboratories (MERL)"></a>
-							<a href="https://www.minlp.com" target="_blank">
-								<img src="./images/sponsors/sponsor_TheOPFirmBlue.png" height="90" alt="The Optimization Firm. Makers of the BARON solver."></a>
-						</div>
-					</div>
-
-					<!-- <div id="other sponsors">
-						<h3>Other sponsors</h3>
-						<table>
-							<tr>
-								<td>
-									<a href="https://www.cosling.com" target="_blank">
-										<img src="./images/sponsors/sponsor_cosling_thumbnail.png" width="200" alt="Cosling Constraint Solving"></a>
-								</td>
-								<td>
-									<a href="https://www.ibm.com" target="_blank">
-										<img src="./images/sponsors/sponsor_ibm_02_8-bar-reverse.svg" width="200" alt="IBM"></a>
-								</td>
-								<td>
-									<a href="https://www.google.com" target="_blank">
-										<img src="./images/sponsors/sponsor_googlelogo_color_416x140dp.png" width="200" alt="Google"></a>
-									<a href="https://www.merl.com/" target="_blank">
-										<img src="./images/sponsors/sponsor_MERL-Logo-tall.jpg" width="200" alt="Mitsubishi Electric Research Laboratories (MERL)"></a>
-									<a href="https://www.minlp.com" target="_blank">
-										<img src="./images/sponsors/sponsor_TheOPFirmBlue.png" width="200" alt="The Optimization Firm. Makers of the BARON solver."></a>
-								</td>
-							</tr>
-						</table>
-					</div> -->
-				</div>
-
-				
 			</section>
 			
 				
@@ -335,14 +130,14 @@
 					<span class="opener">PROGRAM</span>
 					<ul>
 						<li><a href="schedule.html">Program Overview</a></li>
-						<li><a href="https://www.easychair.org/smart-program/CP2023/" target="_blank">Detailed Program</a></li>
-						<li><a href="https://www.dagstuhl.de/dagpub/978-3-95977-300-3" target="_blank">Proceedings</a></li>
+						<li><a href="detailed-program.html">Detailed Program</a></li>
+						<li><a href="proceedings.html">Proceedings</a></li>
 						<br>
 						<li><a href="accepted_papers.html">Accepted Papers</a></li>
 						<li><a href="invited-talks.html">Invited Talks</a></li>
 						<li><a href="workshops.html">Workshops</a></li>
 						<li><a href="tutorials.html">Tutorials</a></li>
-						<li><a href="https://sites.google.com/view/dpcp23/home" target="_blank">Doctoral Program</a></li>
+						<li><a href="doctoral-program.html">Doctoral Program</a></li>
 						<li><a href="dei.html">DEI Initiatives</a></li>
 					</ul>
 				</li>
@@ -359,10 +154,10 @@
 					<span class="opener">SPONSOR INFORMATION</span>
 					<ul>
 						<li><a href="sponsors.html">This year's sponsors</a></li>
-						<li><a href="documents/CP2023_sponsorship-update.pdf" runat="server">Sponsorship for Constraint Programming (CP) 2027</a></li>
+						<li><a href="sponsorship.html">Sponsorship for Constraint Programming (CP) 2027</a></li>
 					</ul>
 				</li>
-				<li><a href="https://photos.google.com/share/AF1QipMVET7pFbG182M0HKE1AZg3qe1diWIyqw_SR7WFXbbellk3EXG-ebTxtOW62cAtLw?key=Ul8wYUdhU0hmV1lkRkg0Nk1oN2xsV3pOM3JsTW1n" target="_blank">Pictures</a></li>
+				<li><a href="pictures.html">Pictures</a></li>
 				</ul>
 			</nav>
 
@@ -373,22 +168,22 @@
 	    		<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>April 27th</s> April 28th</td>
+				<td>TBD</td>
 			</tr>
 			
 			<tr>
 				<th>Full Paper Submission</th>
-				<td><s>May 2nd</s> May 5th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td><s>June 10th</s> June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td><s>June 14th</s> June 19th</td>
+				<td>TBD</td>
 			</tr>
 
 			</table>
@@ -398,22 +193,22 @@
 			<col width="60%"><col width="40%">
 			<tr>
 				<th>Abstract Submission</th>
-				<td><s>May 1st</s> May 2nd</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Full Paper Submission</th>
-				<td>May 17th (unchanged)</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Start</th>
-				<td>June 15th</td>
+				<td>TBD</td>
 			</tr>
 
 			<tr>
 				<th>Author Response Due</th>
-				<td>June 17th</td>
+				<td>TBD</td>
 			</tr>
 			</table>
 
@@ -422,12 +217,12 @@
 			<col width="60%"><col width="40%">
                 <tr>
                     <th>Final Notification</th>
-                    <td><s>July 3rd</s> July 6th</td>
+                    <td>TBD</td>
                 </tr>
 
                 <tr>
                     <th>Camera Ready</th>
-                    <td><s>July 10th</s> July 15th</td>
+                    <td>TBD</td>
                 </tr>
                 </table>
     		      <p style="font-size: .85em"> Dates are intended as <a href="https://www.timeanddate.com/time/zones/aoe">anywhere on Earth</a> (AoE). </p>                    
